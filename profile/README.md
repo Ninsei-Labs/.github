@@ -17,7 +17,7 @@ on the settlement chain and moves their XMR out, without the Ninsei website and 
 - [recovery-page](https://github.com/Ninsei-Labs/recovery-page): a static page that moves XMR out of a swap
   wallet with the recovery key, in the browser tab; anyone can serve it
 - [witness-node](https://github.com/Ninsei-Labs/witness-node): a read-only Monero witness that serves fixed block
-  slices to the arrival protocol, with no wallet, signing key or order journal
+  slices to the arrival protocol, with no wallet or order journal; an optional operator key signs its slices
 - [denylist](https://github.com/Ninsei-Labs/denylist): the sanctioned EVM addresses (OFAC, UK, EU) that makers and
   interfaces refuse, checked weekly against the sources
 
