@@ -14,6 +14,8 @@ on the settlement chain and moves their XMR out, without the Ninsei website and 
 
 - [sdk](https://github.com/Ninsei-Labs/sdk): the XMR and EVM swap engine for building a Ninsei interface,
   published on npm as [`@ninsei-labs/sdk`](https://www.npmjs.com/package/@ninsei-labs/sdk)
+- [router-escrow-evm](https://github.com/Ninsei-Labs/router-escrow-evm): the EVM escrow, factory, fee vault, maker
+  registry and quote code; one clone per order, with no owner or admin functions
 - [recovery-page](https://github.com/Ninsei-Labs/recovery-page): a static page that moves XMR out of a swap
   wallet with the recovery key, in the browser tab; anyone can serve it
 - [witness-node](https://github.com/Ninsei-Labs/witness-node): a read-only Monero witness that serves fixed block
