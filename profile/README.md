@@ -10,18 +10,21 @@ one-time address that neither party can spend alone. Prices come from quotes sig
 One recovery key of twelve words covers every swap a person makes. With it, the recovery page finds their swaps
 on the settlement chain and moves their XMR out, without the Ninsei website and from any host.
 
-## Repositories
+## Open projects
 
-- [sdk](https://github.com/Ninsei-Labs/sdk): the XMR and EVM swap engine for building a Ninsei interface,
-  published on npm as [`@ninsei-labs/sdk`](https://www.npmjs.com/package/@ninsei-labs/sdk)
-- [router-escrow-evm](https://github.com/Ninsei-Labs/router-escrow-evm): the EVM escrow, factory, fee vault, maker
-  registry and quote code; one clone per order, with no owner or admin functions
-- [recovery-page](https://github.com/Ninsei-Labs/recovery-page): a static page that moves XMR out of a swap
-  wallet with the recovery key, in the browser tab; anyone can serve it
-- [witness-node](https://github.com/Ninsei-Labs/witness-node): a read-only Monero witness that serves fixed block
-  slices to the arrival protocol, with no wallet or order journal; an optional operator key signs its slices
-- [denylist](https://github.com/Ninsei-Labs/denylist): the sanctioned EVM addresses (OFAC, UK, EU) that makers and
-  interfaces refuse, checked weekly against the sources
+Only public repositories are listed here.
+
+- [sdk](https://github.com/Ninsei-Labs/sdk): XMR and EVM swap engine for Ninsei interfaces. [Releases](https://github.com/Ninsei-Labs/sdk/releases) · [npm](https://www.npmjs.com/package/@ninsei-labs/sdk)
+- [router-escrow-evm](https://github.com/Ninsei-Labs/router-escrow-evm): EVM order router and escrow contracts. One clone per order, with no owner or admin functions. [Releases](https://github.com/Ninsei-Labs/router-escrow-evm/releases)
+- [rfq-node](https://github.com/Ninsei-Labs/rfq-node): RFQ node run by a liquidity provider. Signed quotes, order settlement and Monero payment watching. [Releases](https://github.com/Ninsei-Labs/rfq-node/releases)
+- [denylist](https://github.com/Ninsei-Labs/denylist): Sanctioned EVM addresses for Ninsei makers and interfaces. Checked weekly against the sources. [Tags](https://github.com/Ninsei-Labs/denylist/tags)
+
+## Archived
+
+These repositories are no longer maintained. They remain public for reference.
+
+- [recovery-page](https://github.com/Ninsei-Labs/recovery-page): Static page for moving XMR with the recovery key. [Releases](https://github.com/Ninsei-Labs/recovery-page/releases)
+- [witness-node](https://github.com/Ninsei-Labs/witness-node): Read-only Monero witness for the arrival protocol. [Releases](https://github.com/Ninsei-Labs/witness-node/releases)
 
 ## Contributing and security
 
