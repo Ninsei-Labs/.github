@@ -1,28 +1,42 @@
-# Ninsei Labs
+<p align="center">
+  <img src="img/banner.png" width="100%" alt="Ninsei, an RFQ atomic DEX for Monero">
+</p>
 
-Ninsei is an RFQ atomic DEX for Monero: swaps between XMR and USDC, USDT or ETH on Arbitrum at firm quotes from
-competing market makers, with no custodian.
+<h1 align="center">Ninsei, an RFQ atomic DEX for Monero</h1>
 
-Every trade is a bilateral atomic swap between the user and a maker. On the EVM side the user's funds sit in an
-escrow contract created for that one order, with no owner and no admin functions; on the Monero side, in a
-one-time address that neither party can spend alone. Prices come from quotes signed by makers.
+<p align="center">
+  Swap Monero (XMR) and ETH directly with a market maker, without a custodian.<br>
+  RFQ means request for quote: makers compete for your swap with firm, signed prices.
+</p>
 
-One recovery key of twelve words covers every swap a person makes. With it, the recovery page finds their swaps
-on the settlement chain and moves their XMR out, without the Ninsei website and from any host.
+<p align="center">
+  <img src="img/badges/network.svg" alt="Testnet">
+  <a href="https://ninsei.finance/testnet"><img src="img/badges/docs.svg" alt="Guide to trying a swap"></a>
+  <a href="https://x.com/ninsei_finance"><img src="img/badges/x.svg" alt="Follow Ninsei on X"></a>
+</p>
 
-## Repositories
+> [!WARNING]
+> **Test network only**<br>
+> Ninsei runs on Monero stagenet and Arbitrum Sepolia for now. Never send real XMR or ETH.
 
-- [sdk](https://github.com/Ninsei-Labs/sdk): the XMR and EVM swap engine for building a Ninsei interface,
-  published on npm as [`@ninsei-labs/sdk`](https://www.npmjs.com/package/@ninsei-labs/sdk)
-- [recovery-page](https://github.com/Ninsei-Labs/recovery-page): a static page that moves XMR out of a swap
-  wallet with the recovery key, in the browser tab; anyone can serve it
-- [witness-node](https://github.com/Ninsei-Labs/witness-node): a read-only Monero witness that serves fixed block
-  slices to the arrival protocol, with no wallet or order journal; an optional operator key signs its slices
-- [denylist](https://github.com/Ninsei-Labs/denylist): the sanctioned EVM addresses (OFAC, UK, EU) that makers and
-  interfaces refuse, checked weekly against the sources
+## Start here
+
+- [Swap XMR and ETH](https://ninsei.finance/swap) · See a price before connecting a wallet.
+- [Read the whitepaper](https://ninsei.finance/whitepaper) · How a swap works, what each side has to trust and where the limits are.
+- [Become a liquidity provider with Ninsei CLI](https://github.com/Ninsei-Labs/cli#readme) · Install the maker and node on your own server, then set your risk limits.
+- [Build an app with the Ninsei SDK](https://github.com/Ninsei-Labs/sdk#readme) · Add swaps and recovery to a wallet or website.
+- [Read the escrow contracts](https://github.com/Ninsei-Labs/router-escrow-evm#readme) · See who can claim or refund the ETH and when.
+
+## Other repositories
+
+| Repository | What you’ll find |
+| --- | --- |
+| [docs](https://github.com/Ninsei-Labs/docs#readme) | Guides and references |
+| [frontend](https://github.com/Ninsei-Labs/frontend#readme) | Swap card and history |
+| [relay](https://github.com/Ninsei-Labs/relay#readme) | Prices and quote requests |
+| [rfq-node](https://github.com/Ninsei-Labs/rfq-node#readme) | Quotes and settlement |
+| [denylist](https://github.com/Ninsei-Labs/denylist#readme) | Address screening lists |
 
 ## Contributing and security
 
-The rules for every repository are in [CONTRIBUTING.md](https://github.com/Ninsei-Labs/.github/blob/main/CONTRIBUTING.md).
-Report a vulnerability privately, as [SECURITY.md](https://github.com/Ninsei-Labs/.github/blob/main/SECURITY.md)
-describes.
+Read the [contribution rules](../CONTRIBUTING.md) or [report a vulnerability privately](../SECURITY.md).
